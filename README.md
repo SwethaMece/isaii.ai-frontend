@@ -1,4 +1,1 @@
-- [x] Import pic1.jpg, pic2.jpg, pic3.jpg in Services.jsx
-- [x] Replace placeholder image in SaaS Products (service-item-1) with pic1
-- [x] Replace placeholder image in Custom AI Solutions (service-item-4) with pic2
-- [x] Replace placeholder image in Web Application (service-item-5) with pic3
+
